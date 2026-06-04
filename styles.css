@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #202124;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  height: 60px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 18px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  color: #202124;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.perfil {
+  width: 32px;
+  height: 32px;
+  background-color: #1a73e8;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor-principal {
+  text-align: center;
+  transform: translateY(-90px);
+}
+
+.logo {
+  font-size: 88px;
+  font-weight: 500;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  letter-spacing: -6px;
+}
+.logo span {
+  display: inline-block;
+}
+
+.azul {
+  color: #4285f4;
+}
+
+.rojo {
+  color: #ea4335;
+}
+
+.amarillo {
+  color: #fbbc05;
+}
+
+.verde {
+  color: #34a853;
+}
+.barra-busqueda {
+  width: 560px;
+  max-width: 90vw;
+  height: 46px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  margin: 0 auto;
+}
+
+.barra-busqueda:hover {
+  box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+
+.barra-busqueda input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 0 12px;
+}
+
+.botones {
+  margin-top: 28px;
+}
+
+button {
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  color: #3c4043;
+  font-size: 14px;
+  padding: 10px 16px;
+  margin: 0 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  border: 1px solid #dadce0;
+}
+
+footer {
+  background-color: #f2f2f2;
+  color: #70757a;
+  font-size: 14px;
+}
+
+.footer-pais {
+  padding: 15px 30px;
+  border-bottom: 1px solid #dadce0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+.footer-links a {
+  color: #70757a;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
